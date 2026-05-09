@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Destinations - My Travel Blog</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Georgia, serif; background-color: #f5f0eb; color: #333; }
+
+    /* HEADER */
+    header { background-color: #2c7a4b; color: white; text-align: center; padding: 40px 20px; }
+    header h1 { font-size: 40px; margin-bottom: 8px; letter-spacing: 1px; }
+    header p { font-size: 16px; color: #c8e6c9; }
+
+    /* NAVIGATION */
+    nav { background-color: #1e5c38; text-align: center; padding: 12px; }
+    nav a { color: white; text-decoration: none; margin: 0 15px; font-size: 16px; transition: color 0.3s; }
+    nav a:hover { color: #c8e6c9; }
+    nav a.active { text-decoration: underline; color: #c8e6c9; }
+
+    /* MAIN CONTENT */
+    .container { max-width: 1100px; margin: 40px auto; padding: 0 24px; }
+
+    /* PAGE TITLE */
+    .page-title { text-align: center; margin-bottom: 36px; }
+    .page-title h2 { font-size: 32px; color: #2c7a4b; margin-bottom: 8px; }
+    .page-title p { color: #888; font-size: 15px; }
+
+    /* DESTINATIONS GRID */
+    .dest-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+    @media (max-width: 900px) { .dest-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .dest-grid { grid-template-columns: 1fr; } }
+
+    /* DESTINATION CARD */
+    .dest-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .dest-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.15);
+    }
+    .dest-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+    .dest-info {
+      padding: 20px;
+    }
+    .dest-info h3 {
+      color: #2c7a4b;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .dest-info p {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.75;
+      margin-bottom: 14px;
+    }
+    .dest-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .dest-tag {
+      display: inline-block;
+      background: #f0faf4;
+      color: #2c7a4b;
+      font-size: 12px;
+      padding: 4px 14px;
+      border-radius: 20px;
+      border: 1px solid #c8e6c9;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #2c7a4b;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌿 My Travel Blog</h1>
+    <p>Exploring the world, one trip at a time</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="destinations.html" class="active">Destinations</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="container">
+    <div class="page-title">
+      <h2>My Destinations</h2>
+      <p>Places I have explored and loved around the world</p>
+    </div>
+
+    <div class="dest-grid">
+
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600" alt="Nepal - Everest Base Camp" />
+        <div class="dest-info">
+          <h3>Nepal - Everest Base Camp</h3>
+          <p>A life-changing trek through the Himalayas. Stunning landscapes, warm Sherpa hospitality, and the roof of the world.</p>
+          <div class="dest-tags">
+            <span class="dest-tag">Trekking</span>
+            <span class="dest-tag">Adventure</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1504214208698-ea1916a2195a?w=600" alt="Thailand - Phuket" />
+        <div class="dest-info">
+          <h3>Thailand - Phuket</h3>
+          <p>Crystal-clear waters, white sandy beaches, vibrant night markets, and the most amazing Pad Thai I've ever tasted.</p>
+          <div class="dest-tags">
+            <span class="dest-tag">Beach</span>
+            <span class="dest-tag">Food</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600" alt="France - Paris" />
+        <div class="dest-info">
+          <h3>France - Paris</h3>
+          <p>The city of love! Eiffel Tower, the Louvre, Seine River walks, and buttery croissants at every corner café.</p>
+          <div class="dest-tags">
+            <span class="dest-tag">Culture</span>
+            <span class="dest-tag">Romance</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600" alt="India - Taj Mahal" />
+        <div class="dest-info">
+          <h3>India - Taj Mahal</h3>
+          <p>A majestic wonder of the world. The Taj Mahal at sunrise was breathtaking — the perfect blend of history and beauty.</p>
+          <div class="dest-tags">
+            <span class="dest-tag">History</span>
+            <span class="dest-tag">Architecture</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1543158181-e6f9f6712055?w=600" alt="Japan - Tokyo" />
+        <div class="dest-info">
+          <h3>Japan - Tokyo</h3>
+          <p>Where ancient temples meet futuristic skyscrapers. The food, fashion, and friendly people made it unforgettable.</p>
+          <div class="dest-tags">
+            <span class="dest-tag">City</span>
+            <span class="dest-tag">Food</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600" alt="Maldives - Island Paradise" />
+        <div class="dest-info">
+          <h3>Maldives - Island Paradise</h3>
+          <p>Overwater bungalows, turquoise lagoons, and vibrant coral reefs. This is what paradise looks like in real life!</p>
+          <div class="dest-tags">
+            <span class="dest-tag">Beach</span>
+            <span class="dest-tag">Luxury</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 My Travel Blog | Made with by Prerana</p>
+  </footer>
+
+</body>
+</html>

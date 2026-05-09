@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About - My Travel Blog</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Georgia, serif; background-color: #f5f0eb; color: #333; }
+
+    /* HEADER */
+    header { background-color: #2c7a4b; color: white; text-align: center; padding: 40px 20px; }
+    header h1 { font-size: 40px; margin-bottom: 8px; letter-spacing: 1px; }
+    header p { font-size: 16px; color: #c8e6c9; }
+
+    /* NAVIGATION */
+    nav { background-color: #1e5c38; text-align: center; padding: 12px; }
+    nav a { color: white; text-decoration: none; margin: 0 15px; font-size: 16px; transition: color 0.3s; }
+    nav a:hover { color: #c8e6c9; }
+    nav a.active { text-decoration: underline; color: #c8e6c9; }
+
+    /* CONTAINER */
+    .container { max-width: 1000px; margin: 40px auto; padding: 0 24px; }
+
+    /* ABOUT CARD */
+    .about-page {
+      background: white;
+      border-radius: 12px;
+      padding: 40px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    .about-page h2 {
+      color: #2c7a4b;
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    .about-page > p {
+      font-size: 16px;
+      line-height: 1.9;
+      color: #444;
+      margin-bottom: 18px;
+    }
+
+    /* STATS */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin: 28px 0;
+    }
+    @media (max-width: 600px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+
+    .stat-box {
+      background: #e8f5e9;
+      border-radius: 10px;
+      padding: 24px 16px;
+      text-align: center;
+    }
+    .stat-box h3 {
+      font-size: 30px;
+      color: #2c7a4b;
+      margin-bottom: 8px;
+    }
+    .stat-box p {
+      font-size: 13px;
+      color: #555;
+    }
+
+    /* WHAT I LOVE */
+    .about-page h3 {
+      color: #2c7a4b;
+      font-size: 22px;
+      margin: 28px 0 14px;
+    }
+
+    .hobby-list {
+      list-style: none;
+      padding: 0;
+    }
+    .hobby-list li {
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+      color: #555;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .hobby-list li::before { content: "✈️"; font-size: 16px; }
+
+    /* LINKS */
+    .about-page a {
+      color: #2c7a4b;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+    .about-page a:hover { color: #1e5c38; }
+
+    /* FOOTER */
+    footer {
+      background-color: #2c7a4b;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌿 My Travel Blog</h1>
+    <p>Exploring the world, one trip at a time</p>
+  </header>
+
+  <nav>
+    <a href="index1.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="about.html" class="active">About</a>
+    <a href="contact.html">Contact</a>
+    
+  </nav>
+
+  <div class="container">
+    <div class="about-page">
+
+      <h2>About Me</h2>
+
+      <p>Hi! I'm <strong>Prerana</strong>, a passionate traveler and storyteller from the beautiful country of Nepal 🇳🇵. I grew up surrounded by the majestic Himalayas, which sparked my love for adventure and exploration from a very young age.</p>
+
+      <p>I started this blog to share my travel experiences, tips, and photos with people who love to travel just as much as I do. Whether it's a weekend trip or a month-long adventure, I believe every journey teaches us something new about the world — and about ourselves.</p>
+
+      <div class="stats">
+        <div class="stat-box">
+          <h3>12+</h3>
+          <p>Countries Visited</p>
+        </div>
+        <div class="stat-box">
+          <h3>35+</h3>
+          <p>Blog Posts Written</p>
+        </div>
+        <div class="stat-box">
+          <h3>5K+</h3>
+          <p>Monthly Readers</p>
+        </div>
+        <div class="stat-box">
+          <h3>3</h3>
+          <p>Years Blogging</p>
+        </div>
+      </div>
+
+      <h3>What I Love</h3>
+      <ul class="hobby-list">
+        <li>Trekking through mountains and nature trails</li>
+        <li>Trying authentic local cuisines everywhere I go</li>
+        <li>Learning about different cultures and traditions</li>
+        <li>Photography — capturing beautiful moments</li>
+        <li>Meeting fellow travelers and making lifelong friends</li>
+        <li>Sustainable and responsible travel</li>
+      </ul>
+
+      <h3>My Travel Philosophy</h3>
+      <p>I believe travel is not just about visiting places — it's about connecting with people, understanding different ways of life, and growing as a person. I always try to travel responsibly, respect local cultures, and leave every place better than I found it.</p>
+
+      <p style="margin-top: 18px;">
+        Want to follow my journey? <a href="#">Get in touch</a> or check out my <a href="destinations.html">Destinations</a> page!
+      </p>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 My Travel Blog | Made with by Prerana</p>
+  </footer>
+
+</body>
+</html>
